@@ -1,1 +1,1 @@
-# _smart-campush-admin
+# _Smart-campush-admin
